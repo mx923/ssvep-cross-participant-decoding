@@ -1,0 +1,32 @@
+{
+  "finished_at": "2026-11-28T13:23:37.856428+08:00",
+  "python": "3.12.14",
+  "versions": {
+    "moabb": "1.7.2",
+    "mne": "1.13.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0"
+  },
+  "source_sha256": {
+    "src\\controls.py": "1acbf83c23591967c0a52cb37bcbf74d4ec7ca1443de3436a95357ae695102bf",
+    "src\\data.py": "c1e5cc9676d7b1207bdec71ca51b2e648756f624f5ba8873ad9ed1b3e30d3f75",
+    "src\\experiment.py": "ee6d3b9fa7542884210d2da105e64d14d389579e565451fac77bd8101725be02",
+    "src\\figures.py": "a1992e2130604a46bf335d5eb384adb0845c2853ef9284d39594086cd3d27f44",
+    "src\\models.py": "d66e4482d08090d0452c55dae6fd854a8a0ff64096a5d114360b3006239ca8de"
+  },
+  "validation": {
+    "1800_trials": true,
+    "all_10_subjects": true,
+    "each_tested_once_per_protocol": true,
+    "no_loso_subject_overlap": true,
+    "no_within_block_overlap": true,
+    "train_only_scaler": true,
+    "cca_protocol_predictions_identical": true,
+    "convergence_warnings": 0
+  }
+}

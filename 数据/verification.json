@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "real_trials": 1800,
+  "held_out_predictions": 7200,
+  "split_membership_checks": 60,
+  "executed_notebook_cells": 9,
+  "embedded_figures": 3,
+  "data_hashes_checked": 10,
+  "summary_recomputed_from_predictions": true,
+  "source_hashes_current": true,
+  "matched_predictions": 36000,
+  "matched_split_checks": 200,
+  "matched_summary_recomputed": true,
+  "independent_numerical_audit": true
+}

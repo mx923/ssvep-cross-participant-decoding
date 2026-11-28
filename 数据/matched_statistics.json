@@ -1,0 +1,23 @@
+{
+  "analysis_role": "Matched-size LOSO control (144 training trials per fit, 20 seeded repeats)",
+  "n_repeats": 20,
+  "n_fits": 200,
+  "n_train": 144,
+  "n_test_per_fit": 180,
+  "sampling": "12 complete blocks; all 9 source subjects included, 3 randomly receive a second block",
+  "accuracy_pct": 36.26111111111111,
+  "within_minus_matched_pp": 19.90555555555556,
+  "loss_ci95_pp": [
+    11.67715277777778,
+    27.883333333333336
+  ],
+  "full_minus_matched_pp": 8.683333333333335,
+  "repeat_mean_range_pct": [
+    34.38888888888889,
+    38.111111111111114
+  ],
+  "repeat_mean_sd_pp": 1.082241915355724,
+  "not_ensemble": true,
+  "independent_inference_unit": "participant (mean over 20 repeats per target subject)",
+  "primary_predictions_sha256": "9dee04745a480bcbb82c6e0f1d237a02fa50228635f645c1bdc1e640df54ef25"
+}

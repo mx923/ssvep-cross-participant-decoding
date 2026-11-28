@@ -1,0 +1,19 @@
+{
+  "spectral_reference": "scipy.signal.periodogram, explicit symmetric Hann, nfft2048, spectrum scaling corrected",
+  "real_trials_checked": 10,
+  "spectral_features_checked": 2880,
+  "spectral_max_abs_log_error": 4.014566457044566e-13,
+  "cca_reference": "sklearn.cross_decomposition.CCA",
+  "cca_comparisons": 30,
+  "cca_max_abs_error": 6.54087894957911e-13,
+  "all_60_lr_splits_reproduced": true,
+  "train_mean_pct": {
+    "loso": 100.0,
+    "within": 100.0
+  },
+  "test_mean_pct": {
+    "loso": 44.94444444444444,
+    "within": 56.166666666666664
+  },
+  "interpretation": "100% training accuracy paired with 44.94%-56.17% test accuracy reflects overfitting in the 288-feature power space."
+}

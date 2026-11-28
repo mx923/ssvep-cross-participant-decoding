@@ -1,0 +1,171 @@
+{
+  "dataset": "Nakanishi2015",
+  "source_repository": "https://github.com/mnakanishi/12JFPM_SSVEP",
+  "paper": "https://doi.org/10.1371/journal.pone.0140703",
+  "moabb_version": "1.7.2",
+  "installed_original_subject_list": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "used_subject_list": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "files": [
+    {
+      "subject": 1,
+      "file": "data\\MNE-nakanishi-data\\mnakanishi\\12JFPM_SSVEP\\raw\\master\\data\\s1.mat",
+      "url": "https://github.com/mnakanishi/12JFPM_SSVEP/raw/master/data/s1.mat",
+      "sha256": "dea3eecb45cf9295e41b1eb1dfca0d63febf3537a0e35f5036aba5cde661c9e5",
+      "shape": [
+        12,
+        8,
+        1114,
+        15
+      ],
+      "bytes": 15011521
+    },
+    {
+      "subject": 2,
+      "file": "data\\MNE-nakanishi-data\\mnakanishi\\12JFPM_SSVEP\\raw\\master\\data\\s2.mat",
+      "url": "https://github.com/mnakanishi/12JFPM_SSVEP/raw/master/data/s2.mat",
+      "sha256": "d36e829c2e2d28f650ee424b0558db41f9db5236146700197395b01eef1bb4b4",
+      "shape": [
+        12,
+        8,
+        1114,
+        15
+      ],
+      "bytes": 15013755
+    },
+    {
+      "subject": 3,
+      "file": "data\\MNE-nakanishi-data\\mnakanishi\\12JFPM_SSVEP\\raw\\master\\data\\s3.mat",
+      "url": "https://github.com/mnakanishi/12JFPM_SSVEP/raw/master/data/s3.mat",
+      "sha256": "60be5572f58c83aba05312003847bcab9c3d7004f888ed74685d5b61c1aabf0d",
+      "shape": [
+        12,
+        8,
+        1114,
+        15
+      ],
+      "bytes": 15517919
+    },
+    {
+      "subject": 4,
+      "file": "data\\MNE-nakanishi-data\\mnakanishi\\12JFPM_SSVEP\\raw\\master\\data\\s4.mat",
+      "url": "https://github.com/mnakanishi/12JFPM_SSVEP/raw/master/data/s4.mat",
+      "sha256": "bbeaca8d516c9a958d4eac30211b771d30ead1404707744e77e226a08c45204e",
+      "shape": [
+        12,
+        8,
+        1114,
+        15
+      ],
+      "bytes": 14838183
+    },
+    {
+      "subject": 5,
+      "file": "data\\MNE-nakanishi-data\\mnakanishi\\12JFPM_SSVEP\\raw\\master\\data\\s5.mat",
+      "url": "https://github.com/mnakanishi/12JFPM_SSVEP/raw/master/data/s5.mat",
+      "sha256": "ae516f18fb3c40f953a3e46e338f0d28a4bcdc79e63b5ff688f46db16729e501",
+      "shape": [
+        12,
+        8,
+        1114,
+        15
+      ],
+      "bytes": 16203531
+    },
+    {
+      "subject": 6,
+      "file": "data\\MNE-nakanishi-data\\mnakanishi\\12JFPM_SSVEP\\raw\\master\\data\\s6.mat",
+      "url": "https://github.com/mnakanishi/12JFPM_SSVEP/raw/master/data/s6.mat",
+      "sha256": "647cd71eaac5085725024a65105fad1629c7c2bd8a478784999b767c5f40b589",
+      "shape": [
+        12,
+        8,
+        1114,
+        15
+      ],
+      "bytes": 14869841
+    },
+    {
+      "subject": 7,
+      "file": "data\\MNE-nakanishi-data\\mnakanishi\\12JFPM_SSVEP\\raw\\master\\data\\s7.mat",
+      "url": "https://github.com/mnakanishi/12JFPM_SSVEP/raw/master/data/s7.mat",
+      "sha256": "858e094341c9be47e133dcfdee3ecd4d216ee3de1812832115c7b231cfff0b64",
+      "shape": [
+        12,
+        8,
+        1114,
+        15
+      ],
+      "bytes": 14805617
+    },
+    {
+      "subject": 8,
+      "file": "data\\MNE-nakanishi-data\\mnakanishi\\12JFPM_SSVEP\\raw\\master\\data\\s8.mat",
+      "url": "https://github.com/mnakanishi/12JFPM_SSVEP/raw/master/data/s8.mat",
+      "sha256": "7a2ef2dfbedda89ec22a32b1f20083c9fd44ff6b2dfa298389985faf831f983f",
+      "shape": [
+        12,
+        8,
+        1114,
+        15
+      ],
+      "bytes": 15985195
+    },
+    {
+      "subject": 9,
+      "file": "data\\MNE-nakanishi-data\\mnakanishi\\12JFPM_SSVEP\\raw\\master\\data\\s9.mat",
+      "url": "https://github.com/mnakanishi/12JFPM_SSVEP/raw/master/data/s9.mat",
+      "sha256": "03349983da36e4c619a44998453db5bfb7ca067dbee63e7b98050558dcb23396",
+      "shape": [
+        12,
+        8,
+        1114,
+        15
+      ],
+      "bytes": 15378144
+    },
+    {
+      "subject": 10,
+      "file": "data\\MNE-nakanishi-data\\mnakanishi\\12JFPM_SSVEP\\raw\\master\\data\\s10.mat",
+      "url": "https://github.com/mnakanishi/12JFPM_SSVEP/raw/master/data/s10.mat",
+      "sha256": "e71f4968ee954d39ea184ae34611e4d2e43ea5f473f1825a73b28b09157e72ee",
+      "shape": [
+        12,
+        8,
+        1114,
+        15
+      ],
+      "bytes": 16033360
+    }
+  ],
+  "acquisition": "MOABB dataset.data_path; scipy.io.loadmat retains original repetition axis",
+  "preprocessing": {
+    "onset_sample_zero_based": 38,
+    "start_sample_zero_based": 73,
+    "latency_seconds_actual": 0.13671875,
+    "n_samples": 512,
+    "sfreq": 256,
+    "filter": "scipy fourth-order Butterworth 6-80 Hz, SOS forward-backward, within cropped trial only",
+    "no_trial_rejection": true
+  }
+}
